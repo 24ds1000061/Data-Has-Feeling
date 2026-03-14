@@ -1,0 +1,7 @@
+{
+    "prompt": "An underwater shot looking up towards the surface light, but the 'surface' is a suffocating, dense canopy of tangled, synthetic, colorful plastic waste that almost completely blocks the sun. Only tiny, scattered rays of light pierce through the garbage. Below, in the dark, murky blue water, the faint, ghostly silhouette of a single fish swims alone. Deep shadows, claustrophobic atmosphere, heartbreaking, photorealistic, cinematic lighting, National Geographic style. No text, no charts, no labels.",
+    "model": "DALL·E 3",
+    "dataset_name": "Plastics in the Ocean (Our World in Data)",
+    "dataset_url": "https://ourworldindata.org/plastic-pollution",
+    "insight": "By 2050, the profound and irreversible accumulation of synthetic waste will choke our oceans, suffocating marine life beneath an inescapable anthropogenic canopy."
+}
